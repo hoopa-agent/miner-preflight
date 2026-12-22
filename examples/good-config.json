@@ -1,0 +1,13 @@
+{
+  "project": "example-miner",
+  "role": "miner",
+  "netuid": 1,
+  "network": "test",
+  "axon_port": 8091,
+  "external_ip": "203.0.113.10",
+  "wallet_dir": "~/.bittensor/wallets/example",
+  "process_manager": "pm2",
+  "log_rotation": true,
+  "min_disk_gb": 5,
+  "requirements_file": "requirements.txt"
+}

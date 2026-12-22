@@ -1,0 +1,10 @@
+{
+  "project": "risky-miner",
+  "role": "miner",
+  "netuid": "one",
+  "network": "prod",
+  "axon_port": 80,
+  "external_ip": "127.0.0.1",
+  "seed_phrase": "do not put this here",
+  "min_disk_gb": 99999
+}
